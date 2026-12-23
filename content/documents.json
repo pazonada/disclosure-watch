@@ -1808,6 +1808,22 @@
     "addedDate": "2026-03-17"
   },
   {
+    "id": "nara-580705298",
+    "title": "AARO [All-Domain Anomaly Resolution Office] UAP [Unidentified Aerial Phenomena] Reporting Guidance",
+    "source": "Archives",
+    "sourceUrl": "https://catalog.archives.gov/id/580705298",
+    "documentUrl": "https://catalog.archives.gov/medialz/electronic-records/rg-615/488808322/FINAL_REDACTED_RE_RE_AARO_UAP_Reporting_Guidance.pdf",
+    "summary": "Record from the National Archives (NAID: 580705298).",
+    "category": "FOIA Release",
+    "importance": "Medium",
+    "tags": [
+      "NARA",
+      "Archives"
+    ],
+    "publishedDate": "2023-10-25",
+    "addedDate": "2026-12-23"
+  },
+  {
     "id": "nara-499915654",
     "title": "UAP 10/24/2023",
     "source": "Archives",
@@ -7743,5 +7759,39 @@
     ],
     "publishedDate": "2009-09-10",
     "addedDate": "2026-10-31"
+  },
+  {
+    "id": "nara-499915952",
+    "title": "Case Resolution of 'Western United States'",
+    "source": "Archives",
+    "sourceUrl": "https://catalog.archives.gov/id/499915952",
+    "documentUrl": "https://catalog.archives.gov/medialz/electronic-records/rg-615/493468580/020_Western_US.pdf",
+    "summary": "This item is the \"Western United States\" Case Resolution from May 8, 2023 from the All-domain Anomaly Resolution Office (AARO).",
+    "category": "FOIA Release",
+    "importance": "Medium",
+    "tags": [
+      "NARA",
+      "Archives",
+      "Record Group 615"
+    ],
+    "publishedDate": "unknown",
+    "addedDate": "2026-12-23"
+  },
+  {
+    "id": "nara-580705290",
+    "title": "NDAA's [National Defense Authorization Act] coverage of UAP [Unidentified Aerial Phenomena] activities at facilities subject to § 73.67",
+    "source": "Archives",
+    "sourceUrl": "https://catalog.archives.gov/id/580705290",
+    "documentUrl": "https://catalog.archives.gov/medialz/electronic-records/rg-615/488808322/FINAL_REDACTED_RE_NDAA_s_coverage_of_UAP_activities_at_facilities_subject_to_73.67.pdf",
+    "summary": "Record from the National Archives (NAID: 580705290).",
+    "category": "FOIA Release",
+    "importance": "Medium",
+    "tags": [
+      "NARA",
+      "Archives",
+      "Record Group 615"
+    ],
+    "publishedDate": "2023-09-05",
+    "addedDate": "2026-12-23"
   }
 ]
